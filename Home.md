@@ -22,7 +22,3 @@ Welcome to the synchly wiki!
 * [Contributing](#contributing)
 * [Show your support](#show-your-support)
 * [License](#license)
-
-
-## Description
-Automate database backups with customizable recurring schedules.
