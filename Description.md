@@ -1,0 +1,1 @@
+Automate database backups with customizable recurring schedules with inbuilt support for cloud storage integration, status notifications, flexible scheduling of notifications, backup compression, backup encryption and backup restoration.
