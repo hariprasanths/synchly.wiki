@@ -1,0 +1,16 @@
+```
+$ synchly [--config module]
+$ synchly [--config module] [--file filepath]
+$ synchly [--disablejob] [--job exampleJob]
+$ synchly [--disable module] [--debug]
+$ synchly [--enablejob] [--job exampleJob]
+$ synchly [--enable module] [--stacktrace]
+$ synchly [--help]
+$ synchly [--job exampleJob] [--config module]
+$ synchly [--jobs]
+$ synchly [--reset]
+$ synchly [--restore]
+$ synchly [--run]
+$ synchly [--start]
+$ synchly [--version]
+```
